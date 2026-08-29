@@ -8,14 +8,14 @@ import math
 import os
 
 W, H = 1200, 630
-BG = (16, 21, 25)
-INK = (238, 240, 236)
-MUTE = (150, 160, 168)
-ACCENT = (232, 137, 74)
-SIGNAL = (224, 160, 33)
+BG = (13, 42, 69)
+INK = (255, 255, 255)
+MUTE = (169, 188, 205)
+ACCENT = (217, 164, 65)
+SIGNAL = (217, 164, 65)
 
 FONT_DIR = r"C:\Windows\Fonts"
-bold = os.path.join(FONT_DIR, "segoeuib.ttf")
+bold = os.path.join(FONT_DIR, "georgiab.ttf")
 semi = os.path.join(FONT_DIR, "seguisb.ttf")
 reg = os.path.join(FONT_DIR, "segoeui.ttf")
 
@@ -33,7 +33,7 @@ gd = ImageDraw.Draw(glow)
 cx, cy, R = 1150, 690, 460
 for i in range(R, 0, -4):
     t = 1 - (i / R)
-    a = (t ** 2.4) * 0.30
+    a = (t ** 2.4) * 0.16
     col = tuple(int(BG[k] + (SIGNAL[k] - BG[k]) * a) for k in range(3))
     gd.ellipse([cx - i, cy - i, cx + i, cy + i], fill=col)
 img = Image.blend(img, glow, 1.0)
@@ -52,7 +52,8 @@ w_swift = d.textlength("Swift ", font=f_brand)
 d.text((PAD + 58 + w_swift, PAD + 4), "Fleet", font=f_brand, fill=MUTE)
 
 # Eyebrow
-d.text((PAD, 232), "C O M M E R C I A L   F L E E T   D I S P O S A L", font=f_eye, fill=MUTE)
+d.rectangle([PAD, 208, PAD + 64, 212], fill=ACCENT)
+d.text((PAD, 236), "C O M M E R C I A L   F L E E T   D I S P O S A L", font=f_eye, fill=MUTE)
 
 # Headline
 lines = ["Send us your list.", "Get a firm offer", "in 24 hours."]
@@ -62,7 +63,7 @@ for ln in lines:
     y += 92
 
 # Rule and footer line
-d.line([PAD, 548, W - PAD, 548], fill=(43, 53, 60), width=1)
+d.line([PAD, 548, W - PAD, 548], fill=(35, 73, 111), width=1)
 d.text((PAD, 566), "Canada and the United States", font=f_sub, fill=MUTE)
 
 label = "swiftfleet.ca"

@@ -36,28 +36,6 @@
   }
 
   /* ---------------------------------------------------------------------
-     Reveal on scroll. Skipped entirely when reduced motion is requested
-     or when IntersectionObserver is missing.
-     --------------------------------------------------------------------- */
-  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var targets = document.querySelectorAll(".reveal");
-
-  if (!reduce && "IntersectionObserver" in window && targets.length) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-in");
-          io.unobserve(entry.target);
-        }
-      });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.06 });
-
-    targets.forEach(function (el) { io.observe(el); });
-  } else {
-    targets.forEach(function (el) { el.classList.add("is-in"); });
-  }
-
-  /* ---------------------------------------------------------------------
      Enquiry form
      Submits normally to whatever endpoint is set in the form action.
      This only adds a spam honeypot check and a friendlier busy state.
