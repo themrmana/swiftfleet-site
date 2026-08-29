@@ -1,0 +1,20 @@
+# ============================================================================
+# PREVIEW SETTING. This blocks every search engine from the entire site.
+#
+# It is deliberate. The site is currently served from a github.io preview URL
+# with placeholder contact details and an unreviewed privacy notice, and none
+# of that should be indexed against the Swift Fleet name.
+#
+# BEFORE LAUNCHING ON swiftfleet.ca, replace this whole file with:
+#
+#     User-agent: *
+#     Allow: /
+#
+#     Sitemap: https://swiftfleet.ca/sitemap.xml
+#
+# Leave it as it is and the real site will be invisible to Google. This is
+# tracked as item 0 in _internal/PLACEHOLDERS.md.
+# ============================================================================
+
+User-agent: *
+Disallow: /

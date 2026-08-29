@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en-CA" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Send your list | Swift Fleet</title>
+<meta name="description" content="Tell us what you have to dispose of and where it is. You'll have a firm purchase offer, with a price on every unit, within 24 hours.">
+<link rel="canonical" href="https://swiftfleet.ca/contact.html">
+<meta name="theme-color" content="#f6f6f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1214" media="(prefers-color-scheme: dark)">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://swiftfleet.ca/contact.html">
+<meta property="og:site_name" content="Swift Fleet">
+<meta property="og:title" content="Send your list | Swift Fleet">
+<meta property="og:description" content="A firm purchase offer within 24 hours, with a price on every unit.">
+<meta property="og:image" content="https://swiftfleet.ca/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Swift Fleet. Send us your list. Get a firm offer in 24 hours. Canada and the United States.">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 16 16">
+      <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-mark" viewBox="0 0 32 32">
+      <g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 3a13 13 0 1 0 13 13"/>
+        <path d="M16 8v8l6 3.5"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="index.html">
+      <svg class="brand__mark" aria-hidden="true" focusable="false"><use href="#i-mark"></use></svg>
+      <span class="brand__name">Swift <span>Fleet</span></span>
+    </a>
+
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-nav">
+      Menu
+    </button>
+
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="how-it-works.html">How it works</a>
+      <a href="what-we-buy.html">What we buy</a>
+      <a href="large-lists.html">Large lists</a>
+      <a class="btn btn--primary" href="contact.html" aria-current="page">Send your list</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <section class="band band--tight">
+    <div class="wrap split split--wide-left">
+
+      <div>
+        <span class="eyebrow eyebrow--accent">Send your list</span>
+        <h1 style="max-width:15ch; margin-top:1rem; font-size:var(--step-4)">
+          Tell us what you've got.
+        </h1>
+        <p class="lede" style="margin-top:1.3rem">
+          A few lines is enough to start. You'll have a firm offer, with a price on every unit, within
+          24 hours.
+        </p>
+
+        <!--
+          ===================================================================
+          FORM ENDPOINT IS NOT CONNECTED YET.
+          Replace action="REPLACE-WITH-FORM-ENDPOINT" below with a real one.
+          Three options are written up in README.md, section "Wiring up the form".
+          Until it is replaced, site.js blocks the submit and says so, rather
+          than letting a real enquiry disappear.
+          ===================================================================
+        -->
+        <form class="form" style="margin-top:2.5rem"
+              data-enquiry-form
+              action="REPLACE-WITH-FORM-ENDPOINT"
+              method="POST">
+
+          <p class="form-note" style="border-top:0; padding-top:0">
+            Fields marked <span class="form__req">*</span> are the ones we need. Everything else helps
+            but can wait.
+          </p>
+
+          <fieldset class="fieldset">
+            <legend>You</legend>
+
+            <div class="field--split">
+              <div class="field">
+                <label for="name">Your name <span class="form__req">*</span></label>
+                <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-err">
+                <span class="field__err" id="name-err">Please tell us who you are.</span>
+              </div>
+
+              <div class="field">
+                <label for="company">Company <span class="form__req">*</span></label>
+                <input type="text" id="company" name="company" autocomplete="organization" required aria-describedby="company-err">
+                <span class="field__err" id="company-err">Please add your company name.</span>
+              </div>
+            </div>
+
+            <div class="field--split">
+              <div class="field">
+                <label for="email">Email <span class="form__req">*</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-err">
+                <span class="field__err" id="email-err">We need a working email to send the offer to.</span>
+              </div>
+
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel">
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend>The units</legend>
+
+            <div class="field--split">
+              <div class="field">
+                <label for="country">Country <span class="form__req">*</span></label>
+                <select id="country" name="country" required aria-describedby="country-hint">
+                  <option value="">Choose one</option>
+                  <option value="CA">Canada</option>
+                  <option value="US">United States</option>
+                  <option value="both">Units in both</option>
+                </select>
+                <span class="field__hint" id="country-hint">This sets the currency and the paperwork.</span>
+              </div>
+
+              <div class="field">
+                <label for="location">City, and province or state <span class="form__req">*</span></label>
+                <input type="text" id="location" name="location" required aria-describedby="location-hint">
+                <span class="field__hint" id="location-hint">Where the units are sitting right now.</span>
+              </div>
+            </div>
+
+            <div class="field--split">
+              <div class="field">
+                <label for="count">Roughly how many units</label>
+                <select id="count" name="unit_count">
+                  <option value="">Choose one</option>
+                  <option>1</option>
+                  <option>2 to 10</option>
+                  <option>11 to 50</option>
+                  <option>51 to 200</option>
+                  <option>More than 200</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="lease">Anything on a lease or with a lienholder?</label>
+                <select id="lease" name="lease_status" aria-describedby="lease-hint">
+                  <option value="">Choose one</option>
+                  <option>No, all owned outright</option>
+                  <option>Yes, some of them</option>
+                  <option>Yes, most of them</option>
+                  <option>Not sure yet</option>
+                </select>
+                <span class="field__hint" id="lease-hint">Not a problem either way. It's just much easier to know now.</span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="list">What's on the list</label>
+              <textarea id="list" name="list"
+                        placeholder="Paste your list here, or just describe it. Year, make, model, the reading on the clock and a word on condition is plenty to start."
+                        aria-describedby="list-hint"></textarea>
+              <span class="field__hint" id="list-hint">
+                Got a spreadsheet, or photos? Paste the list in, or send the files to
+                <a href="mailto:sales@swiftfleet.ca">sales@swiftfleet.ca</a>
+                and mention it here.
+              </span>
+            </div>
+          </fieldset>
+
+          <div class="honey" aria-hidden="true">
+            <label for="website">Leave this field empty</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <p class="form-nojs form-note" style="border-top:0; padding-top:0">
+            This form needs JavaScript to reach us safely. Email your list to
+            <a href="mailto:sales@swiftfleet.ca">sales@swiftfleet.ca</a>
+            instead and we'll pick it up from there.
+          </p>
+
+          <div class="form-status" data-form-status hidden tabindex="-1" role="status"></div>
+
+          <div class="btn-row">
+            <button class="btn btn--primary btn--lg" type="submit">
+              Send it over
+              <svg class="btn__arrow" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg>
+            </button>
+          </div>
+
+          <p class="form-note">
+            We use what you send here to price your units and get back to you.
+            <a href="privacy.html">What we do with it</a>.
+          </p>
+        </form>
+      </div>
+
+      <aside>
+        <div class="card" style="position:sticky; top:6rem">
+          <h2 class="eyebrow">What happens next</h2>
+          <h3 style="font-size:var(--step-1); margin-top:.4rem">Within 24 hours</h3>
+          <p>
+            We read the list, price every unit, and send back one offer with a line for each of them.
+            Counted on Canadian business hours.
+          </p>
+          <hr class="rule" style="margin-block:.6rem">
+          <h3 style="font-size:var(--step-1)">If something needs eyes on it</h3>
+          <p>
+            We'll say which unit and propose a date to come and see it. The clock stops while that's
+            arranged.
+          </p>
+          <hr class="rule" style="margin-block:.6rem">
+          <h3 style="font-size:var(--step-1)">Nothing is committed</h3>
+          <p>
+            An offer is an offer. Counter any line, take part of it, or walk away. Money clears before
+            we collect anything.
+          </p>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <section class="band band--tight band--surface" aria-labelledby="prefer">
+    <div class="wrap wrap--narrow u-center">
+      <h2 id="prefer" style="font-size:var(--step-2)">Rather just email or call?</h2>
+      <p class="lede" style="margin:1rem auto 0; max-width:44ch">
+        That works too. Send the file straight over and we'll take it from there.
+      </p>
+      <div class="btn-row" style="justify-content:center; margin-top:1.8rem">
+        <a class="btn btn--ghost btn--lg" href="mailto:sales@swiftfleet.ca">sales@swiftfleet.ca</a>
+        <span class="btn btn--ghost btn--lg"><span class="todo">REPLACE with phone number</span></span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__grid">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="brand__mark" aria-hidden="true" focusable="false"><use href="#i-mark"></use></svg>
+          <span class="brand__name">Swift <span>Fleet</span></span>
+        </a>
+        <p class="site-footer__blurb">
+          Commercial fleet and equipment disposal across Canada and the United States.
+          A firm purchase offer within 24 hours, counted on Canadian business hours.
+        </p>
+      </div>
+
+      <nav aria-labelledby="f-nav">
+        <h2 id="f-nav">Site</h2>
+        <ul>
+          <li><a href="how-it-works.html">How it works</a></li>
+          <li><a href="what-we-buy.html">What we buy</a></li>
+          <li><a href="large-lists.html">Large lists</a></li>
+          <li><a href="contact.html">Send your list</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2 id="f-contact">Contact</h2>
+        <ul aria-labelledby="f-contact">
+          <li><a href="mailto:sales@swiftfleet.ca">sales@swiftfleet.ca</a></li>
+          <li><span class="todo">REPLACE with phone number</span></li>
+          <li><span class="todo">REPLACE with mailing address</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer__base">
+      <span>&copy; <span data-year>2026</span> <span class="todo">Swift Holdings, exact legal name to confirm</span>. All rights reserved.</span>
+      <span>Canada and the United States.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

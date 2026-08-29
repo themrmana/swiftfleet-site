@@ -1,0 +1,9 @@
+# Internal notes. Never publish these: they name a third party's fleet list,
+# reference a separate company's tax details, and describe which parts of the
+# Swift Fleet platform are not built yet.
+_internal/
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
